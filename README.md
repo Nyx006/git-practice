@@ -1,1 +1,2 @@
-# git-practice
+Git Practice Project
+Hi! I'm Valtri, a student currently learning Application Development and Emerging Technologies in UST-L. This repository is for my GitHub Implementation activity, where I'm practicing the fork and pull model.
